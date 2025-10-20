@@ -1,4 +1,4 @@
-# WifiSaver (chan)
+# WifiSaver
 
 WifiSaver is an Android app (Kotlin) to generate and share Wi‑Fi QR codes. On rooted devices, it can read saved Wi‑Fi configurations to auto‑fill SSID, security, and password.
 
@@ -27,3 +27,4 @@ APK: `app/build/outputs/apk/debug/app-debug.apk`
 
 ## License
 MIT
+
