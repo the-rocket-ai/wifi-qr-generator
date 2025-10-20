@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">WifiSaver</string>
+    <string name="ssid">SSID</string>
+    <string name="password">Passwort</string>
+    <string name="security">Sicherheit</string>
+    <string name="open">Offen</string>
+    <string name="wpa_wpa2">WPA/WPA2</string>
+    <string name="wep">WEP</string>
+    <string name="hidden">Verstecktes Netzwerk</string>
+    <string name="generate_qr">QR erzeugen</string>
+    <string name="share_qr">QR teilen</string>
+    <string name="auto_fill">Automatisch ausfüllen</string>
+    <string name="saved_networks">Gespeicherte Netzwerke</string>
+    <string name="show_password">Passwort anzeigen</string>
+</resources>
