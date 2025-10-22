@@ -12,11 +12,23 @@
     <string name="auto_fill">Auto Fill</string>
     <string name="saved_networks">Saved Networks</string>
     <string name="show_password">Show password</string>
-    <string name="language">Language</string>
-    <string name="lang_en">English</string>
+    <string name="language">Lang    <string name="lang_en">English</string>
     <string name="lang_tr">Türkçe</string>
     <string name="lang_de">Deutsch</string>
     <string name="lang_ku">Kurdî</string>
+    
+    <!-- Root Features -->
+    <string name="root_features">Root Özellikleri</string>
+    <string name="system_tools">Sistem Araçları</string>
+    <string name="security_tools">Güvenlik Araçları</string>
+    <string name="performance_tools">Performans Araçları</string>
+    <string name="advanced_wifi">Gelişmiş WiFi</string>
+    <string name="system_info">Sistem Bilgileri</string>
+    <string name="root_tools">Root Araçları</string>
+    <string name="root_required">Root erişimi gerekli!</string>
+    <string name="root_detected">Root erişimi tespit edildi!</string>
+    <string name="root_not_found">Root erişimi bulunamadı</string>
+</resources>ring>
 </resources>
 
 

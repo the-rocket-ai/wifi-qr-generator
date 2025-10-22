@@ -63,14 +63,74 @@
             android:layout_width="match_parent"
             android:layout_height="300dp"
             android:layout_marginTop="12dp"
-            android:scaleType="fitCenter"
-            android:contentDescription="QR" />
-
-        <Button
+            android:scale        <Button
             android:id="@+id/buttonShare"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/share_qr" />
+
+        <!-- Root Features Section -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:background="#CCCCCC" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔓 Root Özellikleri"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/buttonRootFeatures"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚀 Root Özellikleri"
+            android:backgroundTint="#4CAF50" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/buttonSystemTools"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:text="⚙️ Sistem"
+                android:backgroundTint="#2196F3" />
+
+            <Button
+                android:id="@+id/buttonSecurityTools"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:text="🔒 Güvenlik"
+                android:backgroundTint="#FF9800" />
+
+            <Button
+                android:id="@+id/buttonPerformanceTools"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:text="🚀 Performans"
+                android:backgroundTint="#9C27B0" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>   android:text="@string/share_qr" />
 
     </LinearLayout>
 </ScrollView>
